@@ -31,7 +31,7 @@ services:
       - key: MAIL_HOST
         sync: false
       - key: MAIL_PORT
-        value: "587"
+        value: "2525"          # Mailtrap Sandbox dùng cổng 2525
       - key: MAIL_USERNAME
         sync: false
       - key: MAIL_PASSWORD
