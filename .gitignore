@@ -1,0 +1,36 @@
+# ===== Chỉ đưa mã nguồn dự án lên Git. Mọi thứ dưới đây KHÔNG được đẩy lên =====
+
+# Bí mật & biến môi trường
+.env
+.env.*
+!.env.example
+
+# Báo cáo, tài liệu Word và sơ đồ ngoài dự án
+*.docx
+*.doc
+~$*
+so do.drawio
+
+# Script kiểm thử, log, dữ liệu tạm sinh ra khi test/debug
+AI_test/
+backend/test_backend_suite.py
+backend/run_test_pipeline.ps1
+backend/test_results.json
+backend/server.log
+backend/server_run.log
+backend/uploads/
+*.log
+
+# Công cụ và cấu hình của trợ lý AI / editor, không thuộc dự án
+.agents/
+.hallmark/
+skills-lock.json
+AGENTS.md
+.claude/
+.idea/
+.vscode/
+
+# Build
+node_modules/
+dist/
+target/
