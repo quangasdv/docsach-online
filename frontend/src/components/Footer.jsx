@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 export default function Footer() {
   return (
     <footer className="bg-slate-100 border-t border-slate-200 text-slate-600 py-10 mt-16 text-sm">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
         {/* Cột 1: Thông tin hệ thống */}
         <div className="md:col-span-1">
           <Link to="/" className="font-bold text-blue-700 text-base sm:text-lg mb-2 inline-block whitespace-nowrap">
@@ -51,17 +51,6 @@ export default function Footer() {
             <li><strong className="text-slate-900">Khoa:</strong> Công nghệ Thông tin</li>
             <li><strong className="text-slate-900">Trường:</strong> ĐH TN&amp;MT TP.HCM</li>
           </ul>
-        </div>
-
-        {/* Cột 4: Quy chuẩn & Bản quyền */}
-        <div>
-          <h4 className="text-slate-900 font-bold text-sm mb-3">Quy chuẩn kỹ thuật</h4>
-          <p className="text-xs text-slate-700 leading-relaxed mb-2">
-            Kiến trúc Spring Boot REST API &amp; React SPA, chuẩn hóa CSDL quan hệ 3NF và phân quyền 4 nhóm tác nhân (Khách, Độc giả, Tác giả, Quản trị viên).
-          </p>
-          <div className="text-xs text-slate-700">
-            Phiên bản đồ án tốt nghiệp năm 2026
-          </div>
         </div>
       </div>
 
