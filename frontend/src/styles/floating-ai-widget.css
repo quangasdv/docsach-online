@@ -2,7 +2,7 @@
 .ai-widget {
   position: fixed;
   right: 24px;
-  bottom: 24px;
+  bottom: 64px;
   z-index: 40;
   font-family: var(--font-body, "Epilogue", ui-sans-serif, system-ui, sans-serif);
   color: var(--color-ink, oklch(16% 0 0));
@@ -266,7 +266,7 @@
 @media (max-width: 40rem) {
   .ai-widget {
     right: 16px;
-    bottom: 16px;
+    bottom: 56px;
   }
 
   .ai-widget__header,
